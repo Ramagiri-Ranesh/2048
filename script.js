@@ -52,9 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     }
 
-    function move() {
-        
-    }
+    
 
 
     for(let i = 0; i < gameBoard.length; i++) {

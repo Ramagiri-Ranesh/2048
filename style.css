@@ -1,0 +1,127 @@
+*{
+    font-family: "Arial Black";
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+   
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FAF8F0;
+}
+
+.game-container{
+    text-align: center;
+}
+
+.title{
+    font-size: 3rem;
+    color: #746452;
+}
+
+.game-status{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+}
+
+.game-status h3{
+    font-family: Arial, sans-serif;
+    font-weight: 300;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-right: 100px;
+}
+
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    width: 400px;
+    height: 400px;
+    gap: 10px;
+    padding: 10px;
+    background-color: #9C8A7B;
+    border-radius: 10px;
+    margin: 50px auto;
+}
+
+button{
+    font-family: Arial, sans-serif;
+    font-weight: 300;
+    background-color: #988A7C;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: 1px solid black;
+}
+
+.tile{
+    background-color: #BDAC97;
+    border-radius: 5px;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #746452;
+}
+
+.x2{
+    background-color: #EFE4DA;
+    color: #746452;
+}
+
+.x4{
+    background-color: #EBD8B6;
+    color: #746452;
+}
+
+.x8{
+    background-color: #F2B177;
+    color: white;
+}
+.x16{
+    background-color: #F69462;
+    color: white;
+}
+.x32{
+    background-color: #F77F64;
+    color: white;
+}
+.x64{
+    background-color: #F76444;
+    color: white;
+}
+.x128{
+    background-color: #F1D26C;
+    color: white;
+}
+.x256{
+    background-color: #F1D26C;
+    color: white;
+}
+.x512{
+    background-color: #F1D26C;
+    color: white;
+}
+
+.x1024{
+    background-color: #F1D26C;
+    color: white;
+}
+
+.x4096{
+    background-color: #fe3d3d;
+    color: white;
+}
+
+.x8192{
+    background-color: #ff2020;
+    color: white;
+}
+

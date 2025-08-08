@@ -34,7 +34,7 @@ body {
     font-weight: 300;
     font-size: 1.2rem;
     font-weight: 500;
-    margin-right: 100px;
+    margin-right: 180px;
 }
 
 
@@ -48,7 +48,7 @@ body {
     padding: 10px;
     background-color: #9C8A7B;
     border-radius: 10px;
-    margin: 50px auto;
+    margin: 30px auto;
 }
 
 button{
@@ -125,3 +125,12 @@ button{
     color: white;
 }
 
+.tile-merged {
+    animation: mergeAnim 0.2s ease-in-out;
+}
+
+@keyframes mergeAnim {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
